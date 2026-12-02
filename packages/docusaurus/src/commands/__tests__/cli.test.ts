@@ -326,11 +326,16 @@ describe('CLI', () => {
         'fr',
         '--locale',
         'de',
+        '--keep-locale-path',
         '--no-minify',
       ]);
       expect(buildCommand.build).toHaveBeenCalledWith(
         'website',
-        expect.objectContaining({locale: ['en', 'fr', 'de'], minify: false}),
+        expect.objectContaining({
+          locale: ['en', 'fr', 'de'],
+          keepLocalePath: true,
+          minify: false,
+        }),
         expect.any(Command),
       );
     });

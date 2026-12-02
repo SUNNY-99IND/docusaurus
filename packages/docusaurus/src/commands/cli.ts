@@ -107,6 +107,10 @@ export async function createCLIProgram({
       concatLocaleOptions,
     )
     .option(
+      '--keep-locale-path',
+      'keep the locale path segment when building a single locale',
+    )
+    .option(
       '--no-minify',
       'build website without minimizing JS bundles (default: false)',
     )
