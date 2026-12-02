@@ -506,7 +506,7 @@ You can also build your site for a single locale:
 npm run build -- --locale fr
 ```
 
-When building a single locale at a time, Docusaurus will not add the `/fr/` URL prefix automatically, assuming you want to deploy each locale to a distinct domain.
+When building a single locale at a time, Docusaurus will not add the `/fr/` URL prefix automatically, assuming you want to deploy each locale to a distinct domain. Use `docusaurus build --locale fr --keep-locale-path` to keep the `/fr/` prefix when building locales in parallel for a merged deployment.
 
 On your [static hosting provider](../deployment/index.mdx):
 
